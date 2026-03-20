@@ -1,0 +1,499 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title> CiberPinwi! </title>
+   <style>body {margin: 0;font-family: Arial, sans-serif;background-color: #1E3A5E;color: white;font-size: 15px;}
+header { background-color: #2C4F91;padding: 20px;text-align: center;border-bottom: 4px solid white;}
+
+
+nav {background-color: #587bbc; padding: 15px;border-right: 4px solid white; width: 25%;float: left; }
+nav ol li a:hover {background-color: white; padding: 5px;border-radius: 5px;}
+nav a {color: #CFE8FF;text-decoration: underline;}
+
+nav a:hover {color: #1E3A5E;text-decoration: underline;}
+
+
+section { background-color: #FFFFFF; color: #003366; padding: 20px; margin: 20px; width: 70%; max-width: 900px;float: right;border: 3px solid #2C4F91;box-sizing: border-box;}
+section h2 {color: #2C4F91;}
+
+
+footer { background-color: #2C4F91;color: #FFFFFF;padding: 20px;text-align: center;border-top: 4px solid #1E3A5E;margin-top: 20px;}
+footer a {color: #FFFFFF;text-decoration: none;}
+footer a:hover {text-decoration: underline;}
+
+
+p {line-height: 1.6;text-align: justify; margin-bottom: 15px;}
+html {font-size: 16px;}
+
+.contenedor {width: 1300px;margin: 20px auto; background-color: #3862B0;border: 5px solid #2C4F91;}
+.contenedor::after {content: ""; display: block;clear: both;}
+
+
+.descripcion-grande { font-size: 19px; font-style: italic;}
+
+
+.informacion {text-align: center}
+
+
+.subtitulo { font-size: 24px; font-weight: bold; color: #0d1f33;  text-align: center; text-shadow: 2px 2px 4px #003366;}
+
+
+.menu {padding-left: 20px;}
+.menu li {margin-bottom: 8px;font-size: 17px;}
+.menu li a:hover {background-color: #ffffff;padding: 4px;border-radius: 4px;}
+
+
+.tabla {width: 100%;border-collapse: collapse;margin-top: 20px;}
+.tabla th {background-color: #2C4F91; color: #FFFFFF;padding: 10px;}
+.tabla td {border: 2px solid #3862B0;  padding: 10px; background-color: #FFFFFF;color: #003366;text-align: justify;}
+.tabla-separador {background-color: #3862B0; color: #FFFFFF;font-weight: bold; text-align: center;}
+
+
+#titulo-principal {font-size: 60px;letter-spacing: 8px;margin: 0;}
+
+
+#introduccion, #seguridad, #triada, #contenidos, #Riesgo, #Vulnerabilidad, #Malware {background-color: #a7bbdf ;padding: 10px;border-radius: 10px;}
+
+
+h2 {margin-bottom: 20px;font-size: 24px;}
+h3 {margin-top: 20px;font-size: 20px;}</style>
+  </head>  
+
+  <body>
+<div class="contenedor">
+
+
+       <header>
+
+        <h1 id="titulo-principal"> Ciber <img src=".vscode/Pinwi.png" width="65"> Pinwi! </h1>
+
+        </header>
+
+       <section>
+        <article>
+        <p class="descripcion-grande"> Ciberpinwi! es una página web educativa creada con el objetivo de informar
+        y concientizar especialemente a los jovenes sobre la importancia de la ciberseguridad
+        en la vida digital actual. En un mundo donde utilizamos internet todos los días,
+        es fundamental conocer los riesgos que existen y aprender cómo proteger nuestra información personal.
+       </p>
+
+      <p class="descripcion-grande"> En este sitio encontrarás información sobre conceptos básicos de ciberseguridad,
+       la tríada CIA (Confidencialidad, Integridad y Disponibilidad), los diferentes tipos de malware,
+       amenazas, leyes, así como métodos de prevención, gestión del riesgo organizacional y muchas cosas mas. </p>
+
+     <p class="descripcion-grande"> El propósito principal Ciberpinwi no es solo explicar, sino también comenzar a divulgar
+         buenas prácticas digitales para que los jóvenes puedan navegar en internet de forma segura, responsable y consciente.
+        Pinwi siempre estara contigo </p>
+
+
+        <p><strong>Este sitio utiliza el framework Bootstrap mediante el uso de componentes como navbar, 
+            tablas y botones para mejorar el diseño y la organización del contenido.</strong></p>
+
+        </article>
+    </section>
+
+
+    <nav>
+        <h2 class="subtitulo" id="contenidos"> Contenidos </h2>
+       
+        <ol class="menu">
+           <li><a href="#introduccion">Introducción - ¿Qué es la Ciberseguridad? </a> ☑ </li>
+            <li><a href="#seguridad">Seguridad de la información - Seguridad informática - Ciberseguridad </a> ☑ </li>
+            <li><a href="#triada"> Triada CIA + NR + A </a> ☑ </li>
+            <li><a href="#Riesgo"> Vulnerabilidad, Amenaza y Riesgo </a> ☑ </li>
+            <li><a href="#Vulnerabilidad"> Tipos de Vulnerabilidades  </a>☑ </li>
+            <li><a href="#Malware">Tipos de Malware</a> ☑</li>
+            <li> Contraseñas y autenticaciones ☐ </li>
+            <li> Ciberseguridad en redes sociales ☐ </li>
+            <li> Hacker ≠ Ciberdelicuente ☐ </li>
+            <li> ¿Comó saber a que dedicarte en la Ciberseguridad? ☐ </li>
+            <li> ¿Qué es la deep web? ☐ </li>
+            <li> Deep web vd Dark web ☐ </li>
+            <li> Ingeneria social ☐ </li>
+            <li> Leyes sobre la Ciberseguridad (En colombia) ☐ </li>
+            <li>Futuro de la Ciberseguridad ☐ </li>
+        </ol>
+    </nav>
+
+    <section>
+
+
+        <h2 class="subtitulo" id="introduccion"> Introducción - ¿Qué es la Ciberseguridad?</h2>
+
+
+        <article>
+           
+            <p>La Ciberseguridad se creo en los años de 60, cuando empezaban a estrablecerse conecxione entre computadoras
+                y fueron creandose las primeras redes informáticas. Por la creación de estas mismas redes y especialmente
+                el nacimiento de internet empezaron los <strong> Ciberataques.</strong> Los atacantes
+                ya no necesitaban los dispositivos fisicamente para robar información personal y asi nacio la <strong> Ciberseguridad.</strong>
+            </p>
+        </article>
+        <aside>
+            <p> Los pioneros en este campo que podemos mencionar son la Agencia de Seguridad Nacional
+                del Departamento de Estados Unidos y la coporación RAND, estos mencionados desarollaron un gran informe
+                basado en su pensamientos sobre las computadoras en 1976 </p>
+        </aside>
+        <article>
+           <p> Podriamos decir que la Ciberseguridad es un conjunto de procesos, procedimientos recomendados y soluciones de
+            tecnologia que ayudan a protege tus sistemas criticos, datos y redes contra ataques digitales</p>
+
+        </article>
+        <aside>
+            <p> A medida que los datos van desarrolandose a mayor cantidad y más persnas se conectan en cualquier
+                lugar, las personas con malas intenciones han creado metodos mas avanzados y profesionales para
+                obtener acceso a información y recursos.
+            </p>
+        </aside>
+    </section>
+
+    <section>
+
+
+        <h2 class="subtitulo" id="seguridad">Seguridad de la información - Seguridad informática - Ciberseguridad</h2>
+
+        <article>
+            <p> Para entender estos conceptos empezamos con la madre de todas, la <strong>seguridad de la información</strong>, que como su propio nombre lo dice: protege la
+                información frente a alteraciones, destrucciones o divulgación. Sin importar la forma que esta esté guardada, como la información de un papel,
+                pergamino o jeroglífico, incluso información guardada en una unidad de ssd o disco duro, así que cualquier tipo de información entra aca.</p>
+        </article>
+        <article>
+            <p>Ahora vamos con la <strong>seguridad informática</strong>, que solo se enfoca en proteger a sitios informáticos como hardware, también software, podríamos decir
+                que de aquí mismo sacamos los datos lógicos como ejemplo un antivirus y datos físicos como ejemplo con vigilancia humana con fin de proteger
+                dispositivos de almacenamiento, en general todo lo que es proteger la información y que sea informática. </p>
+        </article>
+        <article>
+            <p>Llegamos al puntos más pequeño, pero aun así más conocido, la cual es la <strong>ciberseguridad </strong>, la cual solamente se enfoca en proteger la información logica,
+                osea la del software, es decir, solamente la información que encontramos digitalmente, ais la ciberseguridad dende de mayor medida en la seguridad
+                informática, ya que sin vigilancia, dañan los discos duros y si no tenemos copia de seguridad la información se va con san pedro.</p>
+        </article>
+        <aside>
+            <p> <strong>Podemos concluir que dependemos y nos basamos totalmente en la seguridad de información pero para definir requerimos términos como seguridad o
+                ciberseguridad para enfatizar en áreas en concreto, pero definiendo: De la Seguridad de la información → Seguridad informática y de la Seguridad
+                informática → Ciberseguridad.</strong></p>
+        </aside>
+    </section>
+
+
+    <section>
+
+
+ <h2 class="subtitulo" id="triada"> Triada CIA + NR + A</h2>
+
+
+    <table class="table table-bordered table-striped">
+
+
+         <tr> <th colspan="2" class="tabla-separador"><strong>Triada CIA </strong> </th> </tr>
+
+
+        <tr><td><strong> Confidelidad (Confidentiality) </strong> </td>
+
+
+            <td> La información solamente debe ser accesible por los usuarios autorizados. Esto quiere decir que si hay información almacenada en una unidad de
+                almacenamiento dentro de un servidor se deben aplicar medidas como implementar controles de acceso, aplicar la ley del mínimo privilegio o cualquier
+                otro procedimiento que garantice que la información no será vista por nadie que no se le sea permitido. </td> </tr>
+
+
+        <tr> <td><strong> Integridad (Integrity) </strong> </td>
+
+
+            <td>La información puede ser cambiada o alterada simplemente por los usuarios con autorización permitida, si un servidor llega a guardar tu información
+                personal la integridad busca que implementen medidas de protección para evitar que alguien puede alterar esa información. </td> </tr>
+
+
+        <tr><td> <strong>Disponibilidad (Availability)</strong></td>
+
+
+            <td>La información debe estar disponible cuando se requiere, podemos decir que en un servidor corre un servicio web el cual permite a los usuarios de
+                internet acceder a él y visualizar un sitio web para consultar, este pilar obliga que se tomen medidas de seguridad pertinente para que este sitio
+                permanezca siempre disponible.</td> </tr>
+
+
+   <tr> <th colspan="2" class="tabla-separador"> NR + A</th> </tr>
+           
+        <tr> <td> <strong> NR (No Repudio) </strong></td>
+
+
+            <td>Se puede mencionar en el caso de demostrar una participación de las partes involucradas en una comunicación y que no se puede repudiar lo contrario,
+                es decir, tenemos 2 activos que se están comunicando entre sí, el no repudio es simplemente que si por ejemplo PinwiA le envió un mensaje a PinwiB y
+                dicho mensaje era un correo electrónico con un PDF que era una presentación sobre los diferentes tipos de pinwinos que hay en el mundo pero realmente
+                tenia un troyano (tipo de virus que será mencionado más adelante) y después llega el administrador de PinwiA diciendo que no me mando nada realmente no
+                puede repudiar porque contamos con pruebas que desde PinwiA me llego un PDF con un troyano y 2 pinwinos rusos,  por estas cosas son importantes las
+                pruebas las cuales pueden ser las metadatos adjuntos en el correo, la forma digital la que se firmó el correo y mas información que tenga de objetivo
+                demostrar que realmente se envió una información o se realizó alguna acción por alguna de las 2 partes. </td> </tr>
+
+
+        <tr><td><strong> A (Autenticación)</strong></td>
+
+
+            <td>Se puede mencionar  en cuando se necesita demostrar (a partir de varios factores) la autenticidad  de un usuario para entrar a tal información,
+                se basa en lo que el usuario saben como una contraseña, en el que el usuario tiene como una llave de accesos física y en lo que el usuario es como
+                ejemplo su huella digital, su rostro o otra cosa de su cuerpo.  </td> </tr>
+    </table>
+
+
+    <article>
+        <p><strong> Estos son los pilares los que todas las medidas de seguridad deberian tener e imprementarse, pero lamentablemente son muchas las personas y empresas que
+            no ven la ciberseguridad como algo necesario, lo ven como algo opcional. </strong></p>
+    </article>
+    </section>
+
+
+    <section>
+        <h2 class="subtitulo" id="Riesgo"> Vulnerabilidad, Amenaza y Riesgo </h2>
+        <article>
+            <p> La ciberseguridad de los activos de <strong> Tecnología de la Información (TI) </strong> es un objetivo de mayor rango en una empresa actual,
+                tres términos clásicos son <strong> vulnerabilidad, amenaza y riesgo </strong>. La gestión del riesgo tiene muchos factores de importancia para
+                la seguridad de una empresa pero… <strong> ¿En que se relacionan y cuáles son sus diferencias? </strong> </p>
+        </article>
+
+
+        <article>
+     <ul>
+      <li> <h3> <strong> Amenaza </strong></h3> </li>
+
+
+          <p> En la <strong> Seguridad Informatica</strong> una <strong> Amenza</strong> es toda acción que aprovecha una vulnerabilidad para atentar
+        contra la seguridad.Un sistema informático afronta este tipo de peligro en tres modalidades: ataques digitales de procedencia externa como el
+        malware; incumplimiento de las medidas de autoprotección digital; o contingencias del tipo de un incendio o robo. </p>
+
+
+        <p> Las principales amenazas de ciberseguridad son: el malware y en especial el ransomware, el phishing o suplantación de identidad, la ingeniería
+            social, la amenaza persistente avanzada, los ataques de denegación de servicio (DoS), las redes sociales, los botnets, la contratación de servicios
+            en la nube y la negligencia de los usuarios.</p>
+
+
+
+
+      <li> <h3><strong> Vulnerabilidad </strong></h3> </li>
+
+
+        <p> En la <strong> Seguridad Informatica</strong> una <strong> Vulnerabilidad </strong>  es una fragilidad o punto débil en un sistema, cuyos datos
+            quedan expuestos a ataques cibernéticos que perjudican su integridad, disponibilidad o confidencialidad. Otros nombres son boquete, brecha o
+            agujero de seguridad. Pueden aparecer por numerosas razones: imperfecciones diseño imperfecto, configuración disfuncional, omisión de procedimientos,
+            averías de programación, descuidos en las actualizaciones. </p>
+
+
+      <li> <h3><strong> Riesgo </strong></h3> </li>
+
+
+
+
+        <p> En la <strong> Seguridad Informatica</strong> un <strong> Riesgo </strong> es el margen de probabilidad de que una unidad o estructura
+            informática reciba un ataque digital, o sea, que una amenaza cibernética se haga realidad. Para calibrar el riesgo de un sistema se reconoce
+            la presencia de una vulnerabilidad del sistema. El riesgo es, por consiguiente, la eventualidad de que la amenaza se ejecute, parasitando una
+            vulnerabilidad no detectada o no resuelta. </p>
+</ul>
+            </article>
+
+
+    </section>
+
+
+    <section>
+        <article>
+            <h2 class="subtitulo" id="Vulnerabilidad"> Tipos de Vulnerabilidades </h2>
+
+
+            <p>Las vulnerabilidades son debilidades o fallos en sistemas, redes o aplicaciones que pueden ser explotadas por atacantes.</p>
+
+
+            <ol>
+                <li><h3><strong>Vulnerabilidades de Software</strong></h3>
+
+
+                <p>Errores en programas o aplicaciones que permiten accesos no autorizados. Como por ejemplo:</p>
+                <ul>
+                    <li>Fallos en el código</li>
+                    <li>Software desactualizado</li>
+                    <li>Errores de configuración</li>
+                </ul>
+                </li>
+           
+                <li><h3><strong>Vulnerabilidades de Red</strong></h3>
+
+
+                <p>Problemas en la infraestructura de red que pueden permitir accesos indebidos. Ejemplos:</p>
+                <ul>
+                    <li>Puertos abiertos innecesarios</li>
+                    <li>Redes WiFi sin contraseña segura</li>
+                    <li>Falta de cifrado en la comunicación</li>
+                </ul>
+               </li>
+         
+                <li><h3><strong>Vulnerabilidades Humanas</strong></h3>
+
+
+                <p>Errores cometidos por las personas. Podemos ver en casos como:</p>
+                <ul>
+                    <li>Uso de contraseñas débiles</li>
+                    <li>Caer en engaños digitales (como correos falsos)</li>
+                    <li>Compartir información sensible</li>
+                </ul>
+                </li>
+                          <li><h3><strong>Vulnerabilidades Físicas</strong></h3>
+
+
+                <p>Riesgos relacionados con el acceso físico a dispositivos.Logramos observar cuandoe:</p>
+                <ul>
+                    <li>Computadores sin bloqueo</li>
+                    <li>Servidores sin protección física</li>
+                    <li>Dispositivos perdidos o robados</li>
+                </ul>
+                </li>
+            </ol>
+
+
+        </article>
+        <aside>
+            <p>las vulnerabilidades pueden presentarse en diferentes áreas como el software, la red, las personas
+                y el entorno físico. Cada una representa un punto débil que puede ser aprovechado por los atacantes si no se
+                toman las medidas adecuadas.</p>
+            <p> Las vulnerabilidades de software y red están relacionadas con fallos técnicos, mientras que las vulnerabilidades
+                humanas y físicas dependen del comportamiento y la protección del entorno. Esto demuestra que la ciberseguridad no
+                solo depende de la tecnología, sino también de la responsabilidad y el cuidado de los usuarios.</p>
+
+
+            <p><strong>Por lo tanto, para mantener un sistema seguro es necesario aplicar actualizaciones constantes, configurar correctamente las redes,
+             capacitar a las personas y proteger físicamente los dispositivos.</strong></p>
+        </aside>
+    </section>
+    <section>
+        <article>
+                        <h2 class="subtitulo" id="Malware"> Tipos de Malware</h2>
+                        <p>El malware es cualquier software creado con la intención de dañar, infiltrarse, espiar o
+                            alterar el funcionamiento normal de un sistema sin el consentimiento del usuario. Puede afectar
+                            computadores, celulares, redes e incluso servidores empresariales.</p>
+                     
+
+
+<table class="table table-bordered table-striped">
+
+
+    <tr>
+        <th colspan="2" class="tabla-separador"><strong>Tipos de Malware</strong></th>
+    </tr>
+
+
+    <tr>
+        <td><strong>Virus</strong></td>
+        <td>
+           <strong> Se adhiere a archivos o programas legítimos y se activa cuando el usuario lo ejecuta. </strong>
+            <br><br>
+             ★ Necesita acción del usuario. <br>
+             ★ Puede modificar o eliminar archivos. <br>
+             ★ Se propaga por USB o descargas. <br>
+             ★ El usuario muchas veces no sabe que está infectado.
+        </td>
+    </tr>
+
+
+    <tr>
+        <td><strong>Gusano (Worm)</strong></td>
+        <td>
+            <strong>Se propaga automáticamente a través de redes sin necesidad de intervención del usuario</strong>
+            <br> <br>
+             ★ Se replica por sí mismo. <br>
+             ★ Puede saturar redes. <br>
+             ★ Se expande rápidamente en empresas. <br>
+             ★ Puede afectar muchos dispositivos en poco tiempo.
+        </td>
+    </tr>
+
+
+    <tr>
+        <td><strong>Troyano</strong></td>
+        <td>
+          <strong>  Se disfraza de programa legítimo para engañar al usuario</strong>
+            <br> <br>
+             ★ No se replica como el gusano <br>
+             ★ Abre puertas traseras <br>
+             ★ Permite robo de información <br>
+             ★ Suele venir en descargas gratuitas o enlaces sospechosos</td> </tr>
+    <tr>
+        <td><strong>Ransomware</strong></td>
+        <td>
+            <strong> Bloquea o cifra archivos y exige un pago para recuperarlos </strong>
+            <br><br>
+             ★ Cifra información importante <br>
+             ★ Afecta personas y empresas <br>
+             ★ Genera pérdidas económicas <br>
+             ★ Es una de las amenazas más graves actualmente</td> </tr>
+
+
+    <tr>
+        <td><strong>Spyware</strong></td>
+        <td>
+            <strong>Se instala sin que el usuario lo note y recopila información personal.</strong>
+            <br> <br>
+             ★ Monitorea actividad en línea <br>
+             ★ Puede robar contraseñas y datos bancarios <br>
+             ★ Funciona en segundo plano <br>
+             ★ Su objetivo es el espionaje digital</td> </tr>
+
+
+    <tr>
+        <td><strong>Adware</strong></td>
+        <td>
+           <strong> Muestra publicidad excesiva o no deseada.</strong>
+            <br> <br>
+             ★ Ventanas emergentes constantes. <br>
+             ★ Redirección a páginas sospechosas. <br>
+             ★ Ralentiza el sistema. <br>
+             ★ Puede recopilar datos de navegación </td> </tr>
+
+
+    <tr>
+        <td><strong>Keylogger</strong></td>
+
+
+        <td><strong>Registra todo lo que el usuario escribe en el teclado.</strong>
+            <br><br>
+
+
+             ★ Captura contraseñas <br>
+             ★ Roba información confidencial <br>
+             ★ Funciona de manera oculta <br>
+             ★ Permite acceso a cuentas personales</td></tr>
+
+
+             </table>
+        </article>
+    </section>
+
+
+     </div>
+ <footer>
+
+
+
+
+       <p class="informacion"> <strong><a href="https://tse4.mm.bing.net/th/id/OIP.PDOnLyaFr3ySV19C3DYP4QHaFZ?rs=1&pid=ImgDetMain&o=7&rm=3">
+        Intenational Ciberpinwi! for Kids - Colombia - Chile - Honduras - Costa rica </a></strong> </p>
+        <p class="informacion"> <strong>Copyright © 2000 Ciberpinwi! inc. All rights reserved. <a href="https://www.pinguinopedia.com/test/"> Privacy Policy
+        </a></strong>  </p>
+
+
+
+
+        <h3 > Información de la autora</h3>
+
+
+
+
+        <p class="informacion"><strong> Nombre:</strong> Katia Isabella Peréz Gonzaléz</p>
+        <p class="informacion"><strong> Correo:</strong> Ck_isabella555@hotmail.com</p>
+        <p class="informacion"><strong> Institución:</strong> Skolmi</p>
+
+
+
+
+    </footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
